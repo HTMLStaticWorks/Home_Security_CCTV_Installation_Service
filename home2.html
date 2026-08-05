@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We Watching | Premium Home Security & CCTV Systems</title>
+  <meta name="description"
+    content="Explore We Watching's custom home and business security packages, including CCTV installation, smart alarms, and remote access systems.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            creamWhite: '#FFFFFF',
+            sage: '#C5A059',
+            meadow: '#B38F44',
+            honey: '#C5A059',
+            cheese: '#E5B842',
+            orange: '#B91C1C',
+            forest: '#18181B',
+            brown: '#27272A',
+            softBeige: '#FDFBF7',
+            headingDark: '#18181B',
+            bodyDark: '#3F3F46',
+            mutedDark: '#71717A',
+          },
+          fontFamily: {
+            playfair: ['Playfair Display', 'serif'],
+            inter: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS & FontAwesome & AOS -->
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+
+<body
+  class="bg-creamWhite text-bodyDark dark:bg-[#0E0E10] dark:text-[#E2E8F0] min-h-screen flex flex-col relative overflow-x-clip">
+
+
+
+
+  <!-- Floating Background Shapes -->
+  <div class="floating-shape top-44 right-10 text-sage opacity-10">
+    <i class="fa-solid fa-video text-8xl"></i>
+  </div>
+  <div class="floating-shape top-96 left-10 text-cheese opacity-10 floating-shape-delay-1">
+    <i class="fa-solid fa-shield-halved text-9xl"></i>
+  </div>
+
+  <!-- Sticky Header / Navbar -->
+  <header
+    class="sticky top-0 z-50 bg-white/80 dark:bg-[#0E0E10]/80 backdrop-blur-md border-b border-sage/10 shadow-sm transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse group">
+          <div
+            class="w-12 h-12 bg-forest dark:bg-sage rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+            <i class="fa-solid fa-shield-halved text-creamWhite dark:text-forest text-2xl"></i>
+          </div>
+          <div class="flex flex-col">
+            <span
+              class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite leading-tight tracking-wide">We Watching</span>
+            <span class="text-[10px] tracking-widest uppercase font-inter text-sage dark:text-cheese font-semibold">Security & CCTV</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav
+          class="hidden lg:flex lg:space-x-4 xl:space-x-8 rtl:space-x-reverse font-inter font-medium text-sm xl:text-base whitespace-nowrap animate-fade-in">
+          <a href="index.html"
+            class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Home</a>
+          <a href="home2.html"
+            class="text-forest dark:text-sage border-b-2 border-forest dark:border-sage px-1 py-2 transition-colors">Home 2</a>
+          <a href="about.html"
+            class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">About Us</a>
+          <a href="courses.html"
+            class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">CCTV & Alarms</a>
+          <a href="pricing.html"
+            class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Packages & Pricing</a>
+          <a href="contact.html"
+            class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right CTA & Toggles -->
+        <div class="flex items-center space-x-2 md:space-x-4 rtl:space-x-reverse">
+          <!-- Theme Toggle (Desktop only) -->
+          <button
+            class="theme-toggle hidden lg:flex w-9 h-9 sm:w-10 sm:h-10 items-center justify-center rounded-lg border border-sage/20 hover:bg-softBeige dark:hover:bg-forest/20 text-forest dark:text-creamWhite transition-all"
+            aria-label="Toggle Theme">
+            <i class="fa-solid fa-sun dark:hidden"></i>
+            <i class="fa-solid fa-moon hidden dark:block"></i>
+          </button>
+
+          <!-- RTL Toggle (Desktop only) -->
+          <button
+            class="rtl-toggle hidden lg:flex w-9 h-9 sm:w-10 sm:h-10 items-center justify-center rounded-lg border border-sage/20 hover:bg-softBeige dark:hover:bg-forest/20 text-forest dark:text-creamWhite transition-all"
+            aria-label="Toggle Layout Direction">
+            <i class="fa-solid fa-right-left rtl-flip"></i>
+          </button>
+
+          <!-- Signup (Desktop only) -->
+          <a href="signup.html"
+            class="hidden lg:inline-block bg-forest hover:bg-forest/90 dark:bg-sage dark:hover:bg-sage/90 text-creamWhite dark:text-forest font-semibold px-4 py-2 sm:px-6 sm:py-2.5 rounded-lg shadow-md transition-all duration-300 hover:shadow-lg text-xs sm:text-sm">
+            Sign Up
+          </a>
+
+          <!-- Hamburger Button -->
+          <button id="mobile-menu-btn"
+            class="lg:hidden w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-lg border border-sage/20 text-forest dark:text-creamWhite animate-pulse"
+            aria-expanded="false" aria-label="Open menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-out Menu -->
+    <div id="mobile-menu"
+      class="hidden lg:hidden bg-creamWhite dark:bg-[#1C1C1F] border-t border-sage/10 px-6 py-8 space-y-5 shadow-xl transition-all duration-300 rounded-b-2xl font-inter">
+      <nav class="flex flex-col space-y-2 font-medium">
+        <a href="index.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+          <i class="fa-solid fa-house mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
+          <span>Home</span>
+        </a>
+        <a href="home2.html" class="flex items-center justify-center text-forest dark:text-sage font-bold py-3 px-4 bg-sage/10 dark:bg-sage/5 rounded-xl transition-all duration-300">
+          <i class="fa-solid fa-shield-halved mr-3 w-5 text-center text-sage"></i>
+          <span>Home 2</span>
+        </a>
+        <a href="about.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+          <i class="fa-solid fa-circle-info mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
+          <span>About Us</span>
+        </a>
+        <a href="courses.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+          <i class="fa-solid fa-video mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
+          <span>CCTV & Alarms</span>
+        </a>
+        <a href="pricing.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+          <i class="fa-solid fa-tags mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
+          <span>Packages & Pricing</span>
+        </a>
+        <a href="contact.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+          <i class="fa-solid fa-envelope mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+
+      <!-- Preferences Toggles (Same Row Stack) -->
+      <div class="pt-4 border-t border-sage/10 flex justify-center space-x-4 rtl:space-x-reverse">
+        <!-- Theme Toggle (Mobile) -->
+        <button
+          class="theme-toggle w-12 h-12 flex items-center justify-center rounded-xl border border-sage/20 text-forest dark:text-creamWhite hover:bg-softBeige dark:hover:bg-forest/20 transition-all text-lg"
+          aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun dark:hidden"></i>
+          <i class="fa-solid fa-moon hidden dark:block"></i>
+        </button>
+
+        <!-- RTL Toggle (Mobile) -->
+        <button
+          class="rtl-toggle w-12 h-12 flex items-center justify-center rounded-xl border border-sage/20 text-forest dark:text-creamWhite hover:bg-softBeige dark:hover:bg-forest/20 transition-all text-lg"
+          aria-label="Toggle Layout Direction">
+          <i class="fa-solid fa-right-left"></i>
+        </button>
+      </div>
+
+      <!-- Action Button -->
+      <div class="pt-2 flex justify-center font-inter">
+        <a href="signup.html"
+          class="w-48 text-center bg-forest text-creamWhite dark:bg-sage dark:text-forest py-2.5 rounded-xl font-semibold shadow-lg hover:bg-forest/90 transition-all duration-300 text-sm tracking-wide">Sign
+          Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Width Hero Section -->
+  <section class="relative min-h-[80vh] lg:h-[80vh] xl:h-[85vh] flex items-center justify-center overflow-hidden bg-[#18181B] py-16 sm:py-20 lg:py-0">
+    <!-- Background image container for tablet/desktop -->
+    <div class="absolute inset-0 bg-cover bg-center hidden sm:block z-0"
+      style="background-image: linear-gradient(to bottom, rgba(24, 24, 27, 0.7) 40%, rgba(24, 24, 27, 0.9) 100%), url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1200&q=80');">
+    </div>
+    
+    <div class="max-w-4xl mx-auto px-4 z-10 text-creamWhite text-center" data-aos="zoom-in" data-aos-duration="1000">
+      <span
+        class="inline-block bg-bold/10 border border-bold/20 text-cheese font-semibold text-xs sm:text-sm uppercase tracking-widest px-4 py-1.5 rounded-full mb-4 sm:mb-6 font-inter">
+        Always Watching &bull; 24/7 Security
+      </span>
+      <h1 class="font-playfair font-bold text-3xl sm:text-5xl md:text-8xl leading-tight mb-4 sm:mb-6">
+        Always Watching.<br>Protect What Matters.
+      </h1>
+      <p class="font-inter text-base sm:text-lg md:text-xl text-gray-200 mb-6 sm:mb-10 leading-relaxed max-w-2xl mx-auto">
+        Professionally installed security cameras and home alarm systems customized for your peace of mind.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="courses.html"
+          class="bg-honey hover:bg-honey/90 text-forest font-semibold px-8 py-4 rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 text-lg">
+          Our Packages
+        </a>
+        <a href="contact.html"
+          class="bg-white text-forest hover:bg-honey hover:text-forest font-semibold px-8 py-4 rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300 text-lg">
+          Book Free Survey
+        </a>
+      </div>
+      
+      <!-- Separate hero image for 360px / mobile screen sizes -->
+      <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80" 
+        alt="We Watching Home CCTV Security Camera" 
+        class="block sm:hidden w-full h-48 sm:h-56 object-cover rounded-2xl mt-6 sm:mt-8 shadow-lg border border-white/10 relative z-10 animate-fade-in">
+    </div>
+  </section>
+
+  <!-- Farm Gallery Section -->
+  <section class="py-24 bg-white dark:bg-[#0E0E10]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Surveillance Quality</span>
+        <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3">Security Systems in Action</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80" alt="Home CCTV Camera"
+            class="w-full h-full object-cover">
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+            alt="Surveillance exterior monitoring" class="w-full h-full object-cover">
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80" alt="Alarm system keypad"
+            class="w-full h-full object-cover">
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="400">
+          <img src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=600&q=80" alt="Certified installer camera check"
+            class="w-full h-full object-cover">
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="500">
+          <img src="https://images.unsplash.com/photo-1524413840003-0586e5e04d48?auto=format&fit=crop&w=600&q=80" alt="Multiple security cameras"
+            class="w-full h-full object-cover">
+        </div>
+        <div class="h-80 rounded-2xl overflow-hidden shadow-md zoom-img-container" data-aos="fade-up"
+          data-aos-delay="600">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80" alt="Commercial property security camera"
+            class="w-full h-full object-cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Cheese Collection (Featured scroll style) -->
+  <section class="py-24 bg-softBeige dark:bg-[#121214]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+        <div data-aos="fade-right">
+          <span
+            class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Most Popular Packages</span>
+          <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3">Core CCTV & Alarm Systems</h2>
+        </div>
+        <div class="mt-4 md:mt-0" data-aos="fade-left">
+          <a href="courses.html"
+            class="inline-block bg-forest hover:bg-forest/90 text-creamWhite font-semibold px-6 py-3 rounded-lg transition-all shadow-md">
+            View All Packages
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Card Left -->
+        <div
+          class="bg-white dark:bg-[#1C1C1F] rounded-2xl p-8 shadow-md flex flex-col lg:flex-row gap-6 items-center border border-sage/10 premium-card"
+          data-aos="fade-right">
+          <div class="w-full lg:w-1/2 h-64 md:h-80 lg:h-64 rounded-xl overflow-hidden zoom-img-container shrink-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="OSHA 30-Hour"
+              class="w-full h-full object-cover">
+          </div>
+          <div class="w-full lg:w-1/2 text-left rtl:text-right font-inter">
+            <span class="text-xs bg-forest/10 text-forest dark:text-sage font-bold py-1 px-2.5 rounded font-inter">Most Popular</span>
+            <h3 class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite mt-3 mb-2">Premium 4-Camera CCTV</h3>
+            <p class="text-sm text-mutedDark dark:text-gray-300 mb-4 font-inter">
+              Professional IP cameras, 8-Channel NVR, 2TB local hard drive, and mobile remote control application.
+            </p>
+            <span class="text-xs text-honey block font-semibold font-inter"><i class="fa-solid fa-shield-halved mr-1.5"></i>Format: Onsite Professional Setup</span>
+          </div>
+        </div>
+
+        <!-- Card Right -->
+        <div
+          class="bg-white dark:bg-[#1C1C1F] rounded-2xl p-8 shadow-md flex flex-col lg:flex-row gap-6 items-center border border-sage/10 premium-card"
+          data-aos="fade-left">
+          <div class="w-full lg:w-1/2 h-64 md:h-80 lg:h-64 rounded-xl overflow-hidden zoom-img-container shrink-0">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80"
+              alt="Smart Wireless Alarm Pack" class="w-full h-full object-cover">
+          </div>
+          <div class="w-full lg:w-1/2 text-left rtl:text-right font-inter">
+            <span class="text-xs bg-orange/10 text-orange font-bold py-1 px-2.5 rounded font-inter">Wireless</span>
+            <h3 class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite mt-3 mb-2">Smart Alarm System</h3>
+            <p class="text-sm text-mutedDark dark:text-gray-300 mb-4 font-inter">
+              Includes 1x Smart Hub, motion detectors, entry sensors, keychain remotes, and high-decibel siren.
+            </p>
+            <span class="text-xs text-honey block font-semibold font-inter"><i class="fa-solid fa-bell mr-1.5"></i>Format: Onsite Wireless Install</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Our Instructors -->
+  <section class="py-24 bg-white dark:bg-[#0E0E10]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div data-aos="fade-right">
+          <div class="text-center lg:text-left lg:rtl:text-right">
+            <span
+              class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Lead Technician</span>
+            <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3 mb-6">Meet Our Security Experts</h2>
+          </div>
+          <p class="text-mutedDark dark:text-gray-300 text-base md:text-lg mb-6 leading-relaxed font-inter">
+            Our installer team is led by Marcus Vane, a certified security engineer with over 20 years of experience in custom CCTV layouts and remote surveillance installations. By combining local expertise with premium components, our technicians deliver professional peace of mind.
+          </p>
+          <p class="text-mutedDark dark:text-gray-300 text-base md:text-lg mb-8 leading-relaxed italic font-inter">
+            "Your home security is not just about mounting cameras; it is about building a secure perimeter that keeps intruders out. We configure every angle to eliminate vulnerabilities."
+          </p>
+          <a href="about.html"
+            class="inline-flex items-center space-x-2 font-inter font-bold text-forest dark:text-sage hover:text-honey transition-colors">
+            <span>Learn More About Us</span>
+            <i class="fa-solid fa-arrow-right rtl-flip"></i>
+          </a>
+        </div>
+
+        <div class="relative w-full max-w-md md:max-w-lg mx-auto lg:max-w-none" data-aos="fade-left">
+          <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-[#1C1C1F] aspect-square">
+            <img src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=600&q=80" alt="Security Specialist Marcus Vane"
+              class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability Practices -->
+  <section class="py-24 bg-softBeige dark:bg-[#121214]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+        <span class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Security Services</span>
+        <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3">Our Core Installations</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Practice 1 -->
+        <div class="bg-white dark:bg-[#1C1C1F] rounded-2xl border border-sage/10 text-center shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-300"
+          data-aos="fade-up" data-aos-delay="100">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80"
+              alt="Residential Security CCTV" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow flex flex-col justify-center">
+            <h3 class="font-playfair font-bold text-xl text-headingDark dark:text-creamWhite mb-3">Residential CCTV</h3>
+            <p class="text-sm text-mutedDark dark:text-gray-400 font-inter">
+              Custom-tailored camera installations and smart entry systems designed for suburban homes, apartments, and estates.
+            </p>
+          </div>
+        </div>
+
+        <!-- Practice 2 -->
+        <div class="bg-white dark:bg-[#1C1C1F] rounded-2xl border border-sage/10 text-center shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-300"
+          data-aos="fade-up" data-aos-delay="200">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80"
+              alt="Commercial Surveillance" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow flex flex-col justify-center">
+            <h3 class="font-playfair font-bold text-xl text-headingDark dark:text-creamWhite mb-3">Commercial Surveillance</h3>
+            <p class="text-sm text-mutedDark dark:text-gray-400 font-inter">
+              Enterprise-grade IP systems, multi-site network integration, local storage servers, and access control for corporate offices and retail.
+            </p>
+          </div>
+        </div>
+
+        <!-- Practice 3 -->
+        <div class="bg-white dark:bg-[#1C1C1F] rounded-2xl border border-sage/10 text-center shadow-sm overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-300 md:col-span-2 md:max-w-[calc(50%-16px)] md:mx-auto lg:col-span-1 lg:max-w-none lg:mx-0"
+          data-aos="fade-up" data-aos-delay="300">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80"
+              alt="24/7 Smart Monitoring" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+          </div>
+          <div class="p-8 flex-grow flex flex-col justify-center">
+            <h3 class="font-playfair font-bold text-xl text-headingDark dark:text-creamWhite mb-3">Smart Home Alarms</h3>
+            <p class="text-sm text-mutedDark dark:text-gray-400 font-inter">
+              Real-time alerts sent to your phone with immediate siren activation and optional round-the-clock emergency dispatch integration.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certification Guide -->
+  <section class="py-24 bg-white dark:bg-[#0E0E10]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" data-aos="fade-right">
+          <div class="space-y-4">
+            <div class="rounded-xl overflow-hidden shadow-md h-48">
+              <img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80"
+                alt="Camera surveillance" class="w-full h-full object-cover">
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-md h-64">
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80"
+                alt="Home camera setup" class="w-full h-full object-cover">
+            </div>
+          </div>
+          <div class="space-y-4 pt-0 sm:pt-8">
+            <div class="rounded-xl overflow-hidden shadow-md h-64">
+              <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=600&q=80"
+                alt="Security console" class="w-full h-full object-cover">
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-md h-48">
+              <img src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=600&q=80"
+                alt="Security specialist" class="w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-left">
+          <div class="text-center lg:text-left lg:rtl:text-right">
+            <span class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Service Standards</span>
+            <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3 mb-6">Security & Service Coverage Guide</h2>
+          </div>
+          <p class="text-mutedDark dark:text-gray-300 text-base md:text-lg mb-8 font-inter">
+            Ensure your property meets standard safety guidelines. Here is a quick reference guide to our key service terms.
+          </p>
+
+          <div class="space-y-6">
+            <div class="border-b border-sage/10 pb-4">
+              <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Hardware Warranties</h4>
+              <p class="text-sm text-mutedDark dark:text-gray-400 mt-1 font-inter">Every camera, recorder, and smart alarm unit installed by We Watching is backed by a full 2 to 3-year hardware warranty.</p>
+            </div>
+            <div class="border-b border-sage/10 pb-4">
+              <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Local Service Coverage</h4>
+              <p class="text-sm text-mutedDark dark:text-gray-400 mt-1 font-inter">Our experienced technicians cover the entire metropolitan area and surrounding neighborhoods for rapid response times.</p>
+            </div>
+            <div>
+              <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Free Site Surveys</h4>
+              <p class="text-sm text-mutedDark dark:text-gray-400 mt-1 font-inter">Request a free onsite visit from our security designers to inspect your layout, angles, and entry vulnerabilities with zero cost.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industrial Accreditations -->
+  <section class="py-16 bg-softBeige dark:bg-[#18181B] border-t border-b border-sage/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center font-inter">
+      <p class="text-xs uppercase tracking-widest text-mutedDark dark:text-gray-400 font-semibold mb-8">Our Certifications</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 justify-items-center opacity-70">
+        <div class="flex flex-col items-center">
+          <i class="fa-solid fa-trophy text-3xl text-honey mb-2"></i>
+          <span class="text-xs font-bold dark:text-creamWhite">Licensed Security Installers</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <i class="fa-solid fa-ribbon text-3xl text-orange mb-2"></i>
+          <span class="text-xs font-bold dark:text-creamWhite">Certified Alarm Engineers</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <i class="fa-solid fa-circle-check text-3xl text-sage mb-2"></i>
+          <span class="text-xs font-bold dark:text-creamWhite">ASIS Member Organization</span>
+        </div>
+        <div class="flex flex-col items-center">
+          <i class="fa-solid fa-certificate text-3xl text-cheese mb-2"></i>
+          <span class="text-xs font-bold dark:text-creamWhite">FCC & CE Compliant Hardware</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-24 bg-white dark:bg-[#0E0E10]">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <span class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Help & Info</span>
+        <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-4" data-aos="fade-up">
+        <!-- Q1 -->
+        <details class="group border border-sage/20 rounded-xl bg-creamWhite dark:bg-[#1C1C1F] transition-all duration-300">
+          <summary class="flex justify-between items-center font-playfair font-bold text-lg text-headingDark dark:text-creamWhite p-6 cursor-pointer select-none list-none">
+            <span>Are there any monthly subscription fees?</span>
+            <span class="transition-transform duration-300 group-open:rotate-180 text-sage shrink-0 ml-4">
+              <i class="fa-solid fa-chevron-down text-base"></i>
+            </span>
+          </summary>
+          <div class="px-6 pb-6 pt-0 border-t border-sage/10">
+            <p class="text-sm text-mutedDark dark:text-gray-300 leading-relaxed pt-4 font-inter">
+              No, you own the hardware. Our systems record locally to internal hard drives, so you get 24/7 video storage with zero mandatory monthly subscription costs.
+            </p>
+          </div>
+        </details>
+
+        <!-- Q2 -->
+        <details class="group border border-sage/20 rounded-xl bg-creamWhite dark:bg-[#1C1C1F] transition-all duration-300">
+          <summary class="flex justify-between items-center font-playfair font-bold text-lg text-headingDark dark:text-creamWhite p-6 cursor-pointer select-none list-none">
+            <span>Can I view the cameras on my phone while traveling?</span>
+            <span class="transition-transform duration-300 group-open:rotate-180 text-sage shrink-0 ml-4">
+              <i class="fa-solid fa-chevron-down text-base"></i>
+            </span>
+          </summary>
+          <div class="px-6 pb-6 pt-0 border-t border-sage/10">
+            <p class="text-sm text-mutedDark dark:text-gray-300 leading-relaxed pt-4 font-inter">
+              Absolutely. We configure a secure mobile application on your iOS or Android devices during installation, allowing you to view live feeds and review playback from anywhere in the world.
+            </p>
+          </div>
+        </details>
+
+        <!-- Q3 -->
+        <details class="group border border-sage/20 rounded-xl bg-creamWhite dark:bg-[#1C1C1F] transition-all duration-300">
+          <summary class="flex justify-between items-center font-playfair font-bold text-lg text-headingDark dark:text-creamWhite p-6 cursor-pointer select-none list-none">
+            <span>What happens if the power goes out?</span>
+            <span class="transition-transform duration-300 group-open:rotate-180 text-sage shrink-0 ml-4">
+              <i class="fa-solid fa-chevron-down text-base"></i>
+            </span>
+          </summary>
+          <div class="px-6 pb-6 pt-0 border-t border-sage/10">
+            <p class="text-sm text-mutedDark dark:text-gray-300 leading-relaxed pt-4 font-inter">
+              Our smart alarm hubs and cameras can be fitted with backup battery units and cellular backup modules, keeping your security active even during local power cuts.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="py-20 bg-forest text-creamWhite dark:bg-[#18181B]" data-aos="zoom-in">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="font-playfair font-bold text-3xl md:text-5xl text-cheese mb-4">Secure Your Property with We Watching</h2>
+      <p class="text-sage text-base md:text-lg mb-8 max-w-xl mx-auto font-inter">
+        Protect your family, monitor your property, and enjoy complete peace of mind with our custom-designed setups.
+      </p>
+      <a href="contact.html"
+        class="inline-block bg-honey hover:bg-honey/95 text-forest font-semibold px-8 py-4 rounded-lg shadow-md hover:shadow-lg transition-all text-lg">
+        Book Free Site Survey
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer
+    class="bg-white text-bodyDark dark:bg-[#09090A] dark:text-[#E2E8F0] pt-16 pb-8 border-t border-sage/10 dark:border-sage/5 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        <!-- Overview -->
+        <div class="col-span-1 md:col-span-1 lg:col-span-2">
+          <!-- Logo -->
+          <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse group">
+            <div
+              class="w-12 h-12 bg-forest dark:bg-sage rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <i class="fa-solid fa-shield-halved text-creamWhite dark:text-forest text-2xl"></i>
+            </div>
+            <div class="flex flex-col">
+              <span
+                class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite leading-tight tracking-wide">We Watching</span>
+              <span class="text-[10px] tracking-widest uppercase font-inter text-sage dark:text-cheese font-semibold">Security & CCTV</span>
+            </div>
+          </a>
+          <p class="text-sm text-mutedDark dark:text-gray-300 mb-6 leading-relaxed max-w-sm font-inter">
+            Providing premium, custom-designed CCTV and smart alarm system installations to keep homes and businesses secured nationwide.
+          </p>
+          <div class="flex space-x-4 rtl:space-x-reverse">
+            <a href="#"
+               class="w-10 h-10 rounded-full border border-forest/20 dark:border-sage/30 flex items-center justify-center text-forest dark:text-creamWhite hover:bg-forest hover:text-white dark:hover:bg-sage dark:hover:text-forest transition-all"
+               aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"
+               class="w-10 h-10 rounded-full border border-forest/20 dark:border-sage/30 flex items-center justify-center text-forest dark:text-creamWhite hover:bg-forest hover:text-white dark:hover:bg-sage dark:hover:text-forest transition-all"
+               aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"
+               class="w-10 h-10 rounded-full border border-forest/20 dark:border-sage/30 flex items-center justify-center text-forest dark:text-creamWhite hover:bg-forest hover:text-white dark:hover:bg-sage dark:hover:text-forest transition-all"
+               aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          </div>
+        </div>
+
+                <!-- Quick Links -->
+        <div class="col-span-1 md:col-span-1 lg:col-span-1">
+          <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-mutedDark dark:text-gray-300 font-inter">
+            <li><a href="index.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home</a></li>
+            <li><a href="home2.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home 2</a></li>
+            <li><a href="about.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">About Us</a></li>
+            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">CCTV & Alarms</a></li>
+            <li><a href="pricing.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Packages & Pricing</a></li>
+            <li><a href="contact.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+                <!-- Categories -->
+        <div class="col-span-1 md:col-span-1 lg:col-span-1">
+          <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Our Services</h4>
+          <ul class="space-y-2 text-sm text-mutedDark dark:text-gray-300 font-inter">
+            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home CCTV Systems</a></li>
+            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Smart Alarm Kits</a></li>
+            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Commercial Security</a></li>
+            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Risk Assessment</a></li>
+          </ul>
+        </div>
+
+                <!-- Contact Information -->
+        <div class="col-span-1 md:col-span-1 lg:col-span-1">
+          <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Contact Info</h4>
+          <ul class="space-y-3 text-sm text-mutedDark dark:text-gray-300 font-inter">
+            <li class="flex items-start space-x-2.5 rtl:space-x-reverse">
+              <i class="fa-solid fa-map-pin mt-1 text-forest dark:text-sage"></i>
+              <span>128 Security Plaza,<br>Suite 102, Tech City, CA 90210</span>
+            </li>
+            <li class="flex items-center space-x-2.5 rtl:space-x-reverse">
+              <i class="fa-solid fa-phone text-forest dark:text-sage"></i>
+              <span>+1 (800) 555-WATCH</span>
+            </li>
+            <li class="flex items-center space-x-2.5 rtl:space-x-reverse">
+              <i class="fa-solid fa-envelope text-forest dark:text-sage"></i>
+              <span>survey@wewatching.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div
+        class="border-t border-forest/10 dark:border-sage/20 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-mutedDark dark:text-gray-400 font-inter">
+        <p>&copy; 2026 We Watching Security & CCTV Installation All Rights Reserved.</p>
+        <div class="flex space-x-6 rtl:space-x-reverse mt-4 md:mt-0">
+          <a href="#" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Terms & Conditions</a>
+          <a href="login.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Login Portal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top"
+    class="w-12 h-12 bg-honey text-forest hover:bg-forest hover:text-creamWhite rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:-translate-y-1"
+    aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true,
+      easing: 'ease-out-cubic'
+    });
+  </script>
+</body>
+
+</html>
