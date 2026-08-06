@@ -258,3 +258,98 @@ summary {
   padding-right: 1.5rem !important;
 }
 
+/* Subpage Hero Section Padding and Height Adjustments for specific breakpoints (768px, 1024px, 1440px) */
+@media (min-width: 768px) {
+  .page-hero-about,
+  .page-hero-other {
+    min-height: 320px !important;
+    padding-top: 7rem !important;
+    padding-bottom: 7rem !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-hero-about,
+  .page-hero-other {
+    min-height: 390px !important;
+    padding-top: 8rem !important;
+    padding-bottom: 8rem !important;
+  }
+}
+
+@media (min-width: 1440px) {
+  .page-hero-about,
+  .page-hero-other {
+    min-height: 460px !important;
+    padding-top: 9rem !important;
+    padding-bottom: 9rem !important;
+  }
+}
+
+/* Compact header menu at 1024px-1279px (lg range) to prevent wrapping / breaking */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  header nav {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  header nav > * + * {
+    margin-left: 0.5rem !important; /* Reduces space-x-4 to space-x-2 */
+  }
+  [dir="rtl"] header nav > * + * {
+    margin-left: 0 !important;
+    margin-right: 0.5rem !important; /* Handles RTL space-x-reverse */
+  }
+  header nav a {
+    font-size: 0.75rem !important; /* text-xs */
+  }
+  /* Reduce sign-up button size and toggles size slightly */
+  header a[href*="signup.html"] {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    font-size: 0.75rem !important;
+  }
+  header button.theme-toggle,
+  header button.rtl-toggle {
+    width: 2.25rem !important; /* 36px */
+    height: 2.25rem !important;
+  }
+}
+
+/* Align footer contact icons and text starting lines horizontally, and prevent email overflow */
+footer ul li.flex {
+  display: flex !important;
+  align-items: flex-start !important; /* Force top alignment with the first text line */
+  gap: 0.625rem !important; /* Uniform gap spacing in both normal and RTL mode */
+}
+
+footer ul li.flex > * {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+footer ul li.flex i {
+  width: 1.25rem !important; /* Force a fixed width for horizontal alignment */
+  text-align: center !important;
+  margin-top: 0.25rem !important; /* Uniform top spacing to center with starting text line */
+  flex-shrink: 0 !important;
+}
+
+footer ul li.flex span,
+footer ul li.flex a {
+  word-break: break-all !important; /* Prevent long email overflow at narrow screens */
+}
+
+/* Prevent CSS Grid items from expanding to fit long content */
+footer .grid > div {
+  min-width: 0 !important;
+}
+
+/* Fix English question marks and punctuation layout in RTL mode */
+[dir="rtl"] summary > span:first-child,
+[dir="rtl"] details summary > span:first-child {
+  direction: ltr !important;
+  display: inline-block;
+  text-align: right !important;
+}
+
+
