@@ -53,24 +53,28 @@
       <div class="flex items-center justify-between h-20">
         <!-- Logo -->
         <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse group">
-          <div
-            class="w-12 h-12 bg-forest dark:bg-sage rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
-            <i class="fa-solid fa-video text-creamWhite dark:text-forest text-2xl"></i>
+          <div class="relative w-11 h-11 bg-gradient-to-tr from-forest to-stone-800 dark:from-sage dark:to-amber-500 rounded-xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all duration-300">
+            <i class="fa-solid fa-shield-halved text-creamWhite dark:text-forest text-xl relative z-10"></i>
+            <span class="absolute -bottom-1 -right-1 w-5 h-5 bg-sage dark:bg-forest rounded-full border-2 border-white dark:border-[#0E0E10] flex items-center justify-center">
+              <i class="fa-solid fa-video text-[9px] text-white dark:text-sage"></i>
+            </span>
           </div>
           <div class="flex flex-col text-left rtl:text-right font-inter">
-            <span
-              class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite leading-tight tracking-wide">We Watching</span>
-            <span class="text-[10px] tracking-widest uppercase font-inter text-sage dark:text-cheese font-semibold">Security & CCTV</span>
+            <span class="font-bold text-xl tracking-tight text-headingDark dark:text-creamWhite leading-none">
+              WE<span class="text-sage dark:text-cheese font-extrabold">WATCHING</span>
+            </span>
+            <span class="text-[9px] tracking-widest uppercase font-semibold text-mutedDark dark:text-gray-400 mt-1">
+              SECURITY & CCTV
+            </span>
           </div>
         </a>
 
-        <!-- Desktop Navigation -->
         <nav class="hidden lg:flex lg:space-x-4 xl:space-x-8 rtl:space-x-reverse font-inter font-medium text-sm xl:text-base whitespace-nowrap animate-fade-in">
           <a href="index.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Home</a>
           <a href="home2.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Home 2</a>
-          <a href="about.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">About Us</a>
-          <a href="courses.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">CCTV & Alarms</a>
-          <a href="pricing.html" class="text-forest dark:text-sage border-b-2 border-forest dark:border-sage px-1 py-2 transition-colors">Packages & Pricing</a>
+          <a href="about-us.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">About Us</a>
+          <a href="cctv-alarms.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">CCTV & Alarms</a>
+          <a href="packages-pricing.html" class="text-forest dark:text-sage border-b-2 border-forest dark:border-sage px-1 py-2 transition-colors">Packages & Pricing</a>
           <a href="contact.html" class="text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage px-1 py-2 transition-colors">Contact</a>
         </nav>
 
@@ -112,19 +116,19 @@
           <i class="fa-solid fa-shield-halved mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
           <span>Home 2</span>
         </a>
-        <a href="about.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+        <a href="about-us.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
           <i class="fa-solid fa-circle-info mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
           <span>About Us</span>
         </a>
-        <a href="courses.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+        <a href="cctv-alarms.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
           <i class="fa-solid fa-video mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
           <span>CCTV & Alarms</span>
         </a>
-        <a href="pricing.html" class="flex items-center justify-center text-forest dark:text-sage font-bold py-3 px-4 bg-sage/10 dark:bg-sage/5 rounded-xl transition-all duration-300">
+        <a href="packages-pricing.html" class="flex items-center justify-center text-forest dark:text-sage font-bold py-3 px-4 bg-sage/10 dark:bg-sage/5 rounded-xl transition-all duration-300">
           <i class="fa-solid fa-tags mr-3 w-5 text-center text-sage"></i>
           <span>Packages & Pricing</span>
         </a>
-        <a href="contact.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300">
+        <a href="contact.html" class="flex items-center justify-center text-bodyDark dark:text-gray-300 hover:text-forest dark:hover:text-sage py-3 px-4 rounded-xl hover:bg-softBeige dark:hover:bg-forest/20 transition-all duration-300 font-inter">
           <i class="fa-solid fa-envelope mr-3 w-5 text-center text-mutedDark dark:text-gray-400"></i>
           <span>Contact</span>
         </a>
@@ -154,6 +158,7 @@
           class="w-48 text-center bg-forest text-creamWhite dark:bg-sage dark:text-forest py-2.5 rounded-xl font-semibold shadow-lg hover:bg-forest/90 transition-all duration-300 text-sm tracking-wide">Sign
           Up</a>
       </div>
+    </div>
   </header>
 
   <!-- Page Banner -->
@@ -247,28 +252,28 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-20" data-aos="fade-up">
         <span class="text-sage dark:text-cheese font-semibold text-sm uppercase tracking-widest font-inter">Installation Flow</span>
-        <h2 class="font-playfair font-bold text-3xl md:text-5xl text-headingDark dark:text-creamWhite mt-3">Four Simple Steps</h2>
+        <h2 class="font-playfair font-bold text-4xl md:text-6xl text-headingDark dark:text-creamWhite mt-3">Four Simple Steps</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
         <div class="text-center" data-aos="fade-up" data-aos-delay="100">
           <div class="w-16 h-16 rounded-full bg-softBeige dark:bg-[#1C1C1F] text-forest dark:text-sage font-bold text-xl flex items-center justify-center mx-auto mb-4 border border-sage/20">1</div>
-          <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Request Survey</h4>
+          <h4 class="font-playfair font-bold text-xl md:text-2xl text-headingDark dark:text-creamWhite">Request Survey</h4>
           <p class="text-xs text-mutedDark dark:text-gray-400 mt-2 font-inter">Fill out the contact form below with your property details and custom needs.</p>
         </div>
         <div class="text-center" data-aos="fade-up" data-aos-delay="200">
           <div class="w-16 h-16 rounded-full bg-softBeige dark:bg-[#1C1C1F] text-forest dark:text-sage font-bold text-xl flex items-center justify-center mx-auto mb-4 border border-sage/20">2</div>
-          <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Site Inspection</h4>
+          <h4 class="font-playfair font-bold text-xl md:text-2xl text-headingDark dark:text-creamWhite">Site Inspection</h4>
           <p class="text-xs text-mutedDark dark:text-gray-400 mt-2 font-inter">Our specialists inspect your layout to customize angles and sensor points.</p>
         </div>
         <div class="text-center" data-aos="fade-up" data-aos-delay="300">
           <div class="w-16 h-16 rounded-full bg-softBeige dark:bg-[#1C1C1F] text-forest dark:text-sage font-bold text-xl flex items-center justify-center mx-auto mb-4 border border-sage/20">3</div>
-          <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Precision Setup</h4>
+          <h4 class="font-playfair font-bold text-xl md:text-2xl text-headingDark dark:text-creamWhite">Precision Setup</h4>
           <p class="text-xs text-mutedDark dark:text-gray-400 mt-2 font-inter">We hardwire the NVR system, mount cameras, and run connection testing.</p>
         </div>
         <div class="text-center" data-aos="fade-up" data-aos-delay="400">
           <div class="w-16 h-16 rounded-full bg-softBeige dark:bg-[#1C1C1F] text-forest dark:text-sage font-bold text-xl flex items-center justify-center mx-auto mb-4 border border-sage/20">4</div>
-          <h4 class="font-playfair font-bold text-lg text-headingDark dark:text-creamWhite">Remote Access</h4>
+          <h4 class="font-playfair font-bold text-xl md:text-2xl text-headingDark dark:text-creamWhite">Remote Access</h4>
           <p class="text-xs text-mutedDark dark:text-gray-400 mt-2 font-inter">We sync secure mobile apps and hand over full control with a training walkthrough.</p>
         </div>
       </div>
@@ -367,14 +372,19 @@
         <div class="col-span-1 md:col-span-1 lg:col-span-2">
           <!-- Logo -->
           <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse group">
-            <div
-              class="w-12 h-12 bg-forest dark:bg-sage rounded-xl flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform duration-300">
-              <i class="fa-solid fa-video text-creamWhite dark:text-forest text-2xl"></i>
+            <div class="relative w-11 h-11 bg-gradient-to-tr from-forest to-stone-800 dark:from-sage dark:to-amber-500 rounded-xl flex items-center justify-center shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all duration-300">
+              <i class="fa-solid fa-shield-halved text-creamWhite dark:text-forest text-xl relative z-10"></i>
+              <span class="absolute -bottom-1 -right-1 w-5 h-5 bg-sage dark:bg-forest rounded-full border-2 border-white dark:border-[#0E0E10] flex items-center justify-center">
+                <i class="fa-solid fa-video text-[9px] text-white dark:text-sage"></i>
+              </span>
             </div>
             <div class="flex flex-col text-left rtl:text-right font-inter">
-              <span
-                class="font-playfair font-bold text-2xl text-headingDark dark:text-creamWhite leading-tight tracking-wide">We Watching</span>
-              <span class="text-[10px] tracking-widest uppercase font-inter text-sage dark:text-cheese font-semibold">Security & CCTV</span>
+              <span class="font-bold text-xl tracking-tight text-headingDark dark:text-creamWhite leading-none">
+                WE<span class="text-sage dark:text-cheese font-extrabold">WATCHING</span>
+              </span>
+              <span class="text-[9px] tracking-widest uppercase font-semibold text-mutedDark dark:text-gray-400 mt-1">
+                SECURITY & CCTV
+              </span>
             </div>
           </a>
           <p class="text-sm text-mutedDark dark:text-gray-300 mb-6 leading-relaxed max-w-sm font-inter">
@@ -388,30 +398,31 @@
         </div>
 
                 <!-- Quick Links -->
+        <!-- Quick Links -->
         <div class="col-span-1 md:col-span-1 lg:col-span-1">
           <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Quick Links</h4>
           <ul class="space-y-2 text-sm text-mutedDark dark:text-gray-300 font-inter">
             <li><a href="index.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home</a></li>
             <li><a href="home2.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home 2</a></li>
-            <li><a href="about.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">About Us</a></li>
-            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">CCTV & Alarms</a></li>
-            <li><a href="pricing.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Packages & Pricing</a></li>
+            <li><a href="about-us.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">About Us</a></li>
+            <li><a href="cctv-alarms.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">CCTV & Alarms</a></li>
+            <li><a href="packages-pricing.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Packages & Pricing</a></li>
             <li><a href="contact.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Contact</a></li>
           </ul>
         </div>
 
-                <!-- Categories -->
+        <!-- Categories -->
         <div class="col-span-1 md:col-span-1 lg:col-span-1">
           <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Our Services</h4>
-          <ul class="space-y-2 text-sm text-mutedDark dark:text-gray-300 font-inter font-inter">
-            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home CCTV Systems</a></li>
-            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Smart Alarm Kits</a></li>
-            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Commercial Security</a></li>
-            <li><a href="courses.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Risk Assessment</a></li>
+          <ul class="space-y-2 text-sm text-mutedDark dark:text-gray-300 font-inter">
+            <li><a href="cctv-alarms.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Home CCTV Systems</a></li>
+            <li><a href="cctv-alarms.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Smart Alarm Kits</a></li>
+            <li><a href="cctv-alarms.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Commercial Security</a></li>
+            <li><a href="cctv-alarms.html" class="hover:text-forest dark:hover:text-creamWhite transition-colors">Risk Assessment</a></li>
           </ul>
         </div>
 
-                <!-- Contact Information -->
+        <!-- Contact Information -->
         <div class="col-span-1 md:col-span-1 lg:col-span-1">
           <h4 class="font-playfair font-semibold text-lg text-forest dark:text-cheese mb-4">Contact Info</h4>
           <ul class="space-y-3 text-sm text-mutedDark dark:text-gray-300 font-inter font-inter">

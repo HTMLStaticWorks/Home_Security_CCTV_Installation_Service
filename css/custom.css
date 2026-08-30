@@ -352,4 +352,13 @@ footer .grid > div {
   text-align: right !important;
 }
 
+/* Hide scrollbars globally or on specific elements while maintaining scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;  /* IE and Edge */
+  scrollbar-width: none !important;  /* Firefox */
+}
+
 
